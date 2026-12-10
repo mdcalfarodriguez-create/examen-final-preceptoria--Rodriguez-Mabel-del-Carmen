@@ -142,7 +142,8 @@ Capacitar a los pares para que escuchen y avisen a un adulto, en vez de resolver
 Puedo insertar el gráfico y este análisis en el docx anterior, si querés.
 
 grafico_pregunta3.png
- 
+ <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7e7cba29-42ee-43a9-892b-ac80ba5e4f9b" />
+
 
 ## Búsqueda 3 
 - **Pregunta que hice:**Estrategias de prevención y de comunicación escuela–familia sobre el uso responsable de celulares y redes.
